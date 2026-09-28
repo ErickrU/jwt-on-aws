@@ -1,0 +1,16 @@
+# dependencies
+node_modules
+
+# CDK
+.cdk.staging
+cdk.out
+cdk-outputs.json
+cdk.context.json
+
+# compiled output (the project runs TypeScript directly; nothing should be emitted)
+*.js
+*.d.ts
+
+# local env / OS
+.env
+.DS_Store

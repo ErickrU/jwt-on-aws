@@ -1,0 +1,35 @@
+{
+  "name": "jwt-on-aws",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A real, deployable example of JWT authentication on AWS: Cognito issues the tokens, API Gateway verifies them (native JWT authorizer and a Lambda authorizer), Lambda reads the claims.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "typecheck": "tsc",
+    "test": "vitest run",
+    "synth": "cdk synth",
+    "bootstrap": "cdk bootstrap",
+    "deploy": "cdk deploy --outputs-file cdk-outputs.json",
+    "destroy": "cdk destroy",
+    "demo": "tsx scripts/demo.ts",
+    "cdk": "cdk"
+  },
+  "devDependencies": {
+    "@aws-sdk/client-cognito-identity-provider": "3.1141.0",
+    "@types/aws-lambda": "8.10.163",
+    "@types/node": "24.19.0",
+    "aws-cdk": "2.1143.0",
+    "esbuild": "0.28.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vitest": "5.0.2"
+  },
+  "dependencies": {
+    "aws-cdk-lib": "2.271.0",
+    "aws-jwt-verify": "5.2.1",
+    "constructs": "10.8.1"
+  }
+}
